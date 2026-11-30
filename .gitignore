@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+node_modules/
+android/
+model.joblib
+sos_log.json
+.DS_Store

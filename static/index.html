@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FloodShield</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>FloodShield</h1>
+  <p class="sub">Flood prediction and rescue assistance</p>
+
+  <section class="loc">
+    <div id="locLabel">No location set</div>
+    <div class="row">
+      <button id="btnGps" class="pill">Use my location</button>
+      <form id="searchForm" class="row grow"><input id="q" placeholder="Search a city or village"><button class="pill">Search</button></form>
+    </div>
+    <div id="results"></div>
+  </section>
+
+  <section class="tiles">
+    <button class="tile blue" data-panel="risk"><span class="ic">🌧</span>Check flood risk</button>
+    <button class="tile green" data-panel="safe"><span class="ic">🏛</span>Safe houses</button>
+    <button class="tile orange" data-panel="alerts"><span class="ic">🔔</span>Alerts</button>
+    <button class="tile red" data-panel="sos"><span class="ic">🆘</span>SOS</button>
+    <button class="tile purple wide" data-panel="data"><span class="ic">📊</span>Use my own dataset</button>
+  </section>
+
+  <section id="panel" class="panel" hidden></section>
+</main>
+
+<div id="sosBar" class="sosbar" hidden>
+  <div><b>Severe flood risk.</b> Sending SOS in <span id="count">10</span>s</div>
+  <button id="cancelSos" class="pill">Cancel</button>
+</div>
+<div id="toast" class="toast" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
